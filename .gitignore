@@ -1,0 +1,47 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool, profiling, and CGO
+*.out
+*.prof
+*.cgo1.go
+*.cgo2.c
+_cgo_defun.c
+_cgo_gotypes.go
+_cgo_export.*
+
+# Dependency directories
+# Bỏ comment dòng dưới nếu bạn dùng go mod vendor và KHÔNG muốn push thư mục vendor lên Git
+# vendor/
+
+# Go workspace file (Dùng khi làm việc với multi-module workspace ở local)
+go.work
+go.work.sum
+
+# Environment variables (Rất quan trọng: Không bao giờ push file chứa API Key/DB Password)
+.env
+.env.*
+!.env.example
+
+# Custom build output directory (Nơi chứa file chạy sau khi chạy lệnh go build)
+bin/
+build/
+tmp/
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS metadata
+.DS_Store
+Thumbs.db
